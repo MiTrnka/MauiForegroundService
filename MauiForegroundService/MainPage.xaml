@@ -1,14 +1,11 @@
 ﻿<?xml version="1.0" encoding="utf-8" ?>
 <ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
              xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
-             x:Class="MauiForegroundService.MainPage">
-
-    <ScrollView>
-        <VerticalStackLayout
-            Padding="30,0"
-            Spacing="25">
-            
-        </VerticalStackLayout>
-    </ScrollView>
-
+             x:Class="MauiForegroundService.MainPage"
+             Title="Foreground demo">
+    <VerticalStackLayout Padding="24" Spacing="16">
+        <Button Text="Start foreground service" Clicked="StartService_Clicked"/>
+        <Button Text="Stop foreground service"  Clicked="StopService_Clicked"/>
+        <Label x:Name="StatusLabel" Text="Service not running" />
+    </VerticalStackLayout>
 </ContentPage>
