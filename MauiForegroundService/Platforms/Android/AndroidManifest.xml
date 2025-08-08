@@ -10,9 +10,10 @@
 
   <!-- foreground service: základní oprávnění -->
   <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+  <!-- Od Android 14 nutne specifikovat typ sluzby, zde typ synchronizace dat -->
   <uses-permission android:name="android.permission.FOREGROUND_SERVICE_DATA_SYNC" />
 
-  <!-- runtime permission pro zobrazení notifikací (Android 13 / API 33+) -->
+  <!-- povoleni pro zobrazení notifikací (Android 13 / API 33+) -->
   <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
 
   <application
@@ -21,7 +22,7 @@
     android:roundIcon="@mipmap/appicon_round"
     android:supportsRtl="true">
 
-    <!-- Deklarace služby s přesným jménem a typem -->
+    <!-- Deklarace služby s přesným jménem a typem (false - sluzbu nemohou spoustet jine aplikace) -->
     <service
       android:name="com.companyname.mauiforegroundservice.Platforms.Android.SimpleForegroundService"
       android:exported="false"
